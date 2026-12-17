@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Afan Tirta Muttaqin - Web Developer Portfolio</title>
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Google Fonts: Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR (Desktop & Mobile Responsive) -->
+  <nav class="navbar navbar-expand-lg bg-white py-3 sticky-top shadow-sm">
+    <div class="container">
+      <!-- Brand Logo -->
+      <a class="brand-logo" href="#">
+        AfanTirta<span class="brand-badge">UX</span>
+      </a>
+
+      <!-- Mobile Quick Action Icons + Hamburger -->
+      <div class="d-flex align-items-center gap-3 d-lg-none">
+        <button class="btn btn-link text-dark p-0" data-bs-toggle="modal" data-bs-target="#hireModal" title="Search / Hire">
+          <i class="bi bi-search fs-5"></i>
+        </button>
+        <button class="btn btn-link text-dark p-0" data-bs-toggle="modal" data-bs-target="#cvModal" title="Download CV">
+          <i class="bi bi-file-earmark-arrow-down fs-5"></i>
+        </button>
+        <button class="navbar-toggler border-0 p-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <!-- Menu Links -->
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto align-items-center text-center py-3 py-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <button class="btn btn-orange" data-bs-toggle="modal" data-bs-target="#cvModal">
+              Download CV
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="py-5">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <!-- Text Column (Left on Desktop, Bottom on Mobile) -->
+        <div class="col-lg-7 order-2 order-lg-1 text-center text-lg-start">
+          <p class="hero-greeting">Hi I am</p>
+          <h2 class="hero-name">Afan Tirta Muttaqin</h2>
+          <h1 class="hero-title mb-3">
+            Web
+            <span class="hero-title-indent">Developer</span>
+          </h1>
+          <p class="text-muted mb-4 mx-auto mx-lg-0" style="max-width: 520px;">
+            Saya membangun website yang modern, responsive, dan mudah digunakan dengan HTML, CSS, dan JavaScript.
+          </p>
+          <button class="btn btn-orange px-4 py-2" data-bs-toggle="modal" data-bs-target="#hireModal">
+            Hire Me
+          </button>
+        </div>
+
+        <!-- Image Column (Right on Desktop, Top on Mobile) -->
+        <div class="col-lg-5 order-1 order-lg-2 text-center">
+          <div class="profile-circle-wrapper mb-4">
+            <img src="img/WhatsApp Image 2026-12-08 at 17.47.47.jpeg" alt="Afan Tirta Muttaqin">
+          </div>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/profile.php?id=100008759881515" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/afan_tirta_/" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.linkedin.com/checkpoint/lg/login-challenge-submit?lastCv=AgEv-ULkExLBbwAAAaJ-27UaNM_fK18XhB0sluE59jEk88i5AFkMvBTyfr8&_d=d&vcd=AgHzWmO8gHkvcwAAAaJ-28pTh6nj8ltv3JEt3oq60zlJJMiYlyoikJvMuRhGBNTzXr2vXJpneoKazR563Q0q_OC0El9aHw&pageInstance=urn%3Ali%3Apage%3Ad_checkpoint_ch_captchaV2Challenge%3BJ6vN3PZkRKGgYzvDuZjLKg%3D%3D&controlId=d_checkpoint_ch_captchaV2Challenge-Submit&ut=0_SqbWQjXl6YA1" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME SECTION -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold display-6">About Me</h2>
+        <p class="text-muted mx-auto" style="max-width: 620px;">
+          A brief introduction about myself
+      </div>
+
+      <!-- 6 Info Items Grid -->
+      <div class="row g-4 justify-content-center" style="max-width: 960px; margin: 0 auto;">
+        <!-- Full Name -->
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="d-flex align-items-start gap-3">
+            <div class="info-icon-box">
+              <i class="bi bi-person-fill"></i>
+            </div>
+            <div>
+              <h6 class="fw-bold mb-1">Full Name</h6>
+              <p class="text-muted small mb-0">Afan Tirta Muttaqin</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="d-flex align-items-start gap-3">
+            <div class="info-icon-box">
+              <i class="bi bi-mortarboard-fill"></i>
+            </div>
+            <div>
+              <h6 class="fw-bold mb-1">Education</h6>
+              <p class="text-muted small mb-0">Universitas Dian Nuswantoro</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pekerjaan -->
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="d-flex align-items-start gap-3">
+            <div class="info-icon-box">
+              <i class="bi bi-briefcase-fill"></i>
+            </div>
+            <div>
+              <h6 class="fw-bold mb-1">Pekerjaan</h6>
+              <p class="text-muted small mb-0">Web Developer</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="d-flex align-items-start gap-3">
+            <div class="info-icon-box">
+              <i class="bi bi-person-lines-fill"></i>
+            </div>
+            <div>
+              <h6 class="fw-bold mb-1">Contact</h6>
+              <p class="text-muted small mb-0">tirtamutaqin@gmail.com<br>+62 896 566 095 516</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hobi -->
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="d-flex align-items-start gap-3">
+            <div class="info-icon-box">
+              <i class="bi bi-controller"></i>
+            </div>
+            <div>
+              <h6 class="fw-bold mb-1">Hobi</h6>
+              <p class="text-muted small mb-0">Sepak Bola, Coding, Futsal</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alamat -->
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="d-flex align-items-start gap-3">
+            <div class="info-icon-box">
+              <i class="bi bi-geo-alt-fill"></i>
+            </div>
+            <div>
+              <h6 class="fw-bold mb-1">Alamat</h6>
+              <p class="text-muted small mb-0">Desa langenharjo, Pati, Jawa Tengah</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MY PROJECTS SECTION -->
+  <section id="projects" class="py-5 mb-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold display-6">My Projects</h2>
+        <p class="text-muted mx-auto" style="max-width: 620px;">
+          Lorem ipsum dolor sit amet consectetur. Mollis erat duis aliquam mauris est risus lectus. Phasellus consequat urna tellus.
+        </p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
+        <button class="filter-btn" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="uiux">UI/UX</button>
+        <button class="filter-btn active" data-filter="web">Web Design</button>
+        <button class="filter-btn" data-filter="app">App Design</button>
+        <button class="filter-btn" data-filter="graphic">Graphic Design</button>
+      </div>
+
+      <!-- Project Cards Grid -->
+      <div class="row g-4">
+        <!-- Project 1 -->
+        <div class="col-12 col-md-6 col-lg-4 project-item" data-category="web">
+          <div class="card project-card h-100"
+               data-bs-toggle="modal"
+               data-bs-target="#projectDetailModal"
+               data-title="AirCalling Landing Page Design"
+               data-category="Web Design"
+               data-img="img/Screenshot 2026-12-10 180252.png"
+               data-desc="Website portfolio personal untuk menampilkan skill dan project.">
+            <div class="project-thumb mb-3">
+              <img src="img/Screenshot 2026-12-10 180252.png">
+            </div>
+            <div class="card-body px-1 pt-0">
+              <span class="project-category">Web Design</span>
+              <p class="fw-normal mt-1">Website portfolio personal untuk menampilkan skill dan project.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-12 col-md-6 col-lg-4 project-item" data-category="web">
+          <div class="card project-card h-100"
+               data-bs-toggle="modal"
+               data-bs-target="#projectDetailModal"
+               data-title="Business Landing Page Design"
+               data-category="Web Design"
+               data-img="img/Screenshot 2026-12-10 180305.png"
+               data-desc="Landing page coffee shop dengan desain modern dan responsive.">
+            <div class="project-thumb mb-3">
+              <img src="img/Screenshot 2026-12-10 180305.png">
+            </div>
+            <div class="card-body px-1 pt-0">
+              <span class="project-category">Web Design</span>
+              <p class="fw-normal mt-1">Landing page coffee shop dengan desain modern dan responsive.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-12 col-md-6 col-lg-4 project-item" data-category="web">
+          <div class="card project-card h-100"
+               data-bs-toggle="modal"
+               data-bs-target="#projectDetailModal"
+               data-title="Ecom Web Page Design"
+               data-category="Web Design"
+               data-img="img/Screenshot 2026-12-10 180325.png"
+               data-desc="Website e-commerce sederhana untuk menampilkan berbagai produk elektronik dengan tampilan yang responsif dan interaktif.">
+            <div class="project-thumb mb-3">
+              <img src="img/Screenshot 2026-12-10 180325.png" alt="Ecom Web Page Design">
+            </div>
+            <div class="card-body px-1 pt-0">
+              <span class="project-category">Web Design</span>
+              <p class="fw-normal mt-1">Website e-commerce sederhana untuk menampilkan berbagai produk elektronik dengan tampilan yang responsif dan interaktif.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== POPUP MODALS ==================== -->
+
+  <!-- 1. Modal Hire Me -->
+  <div class="modal fade" id="hireModal" tabindex="-1" aria-labelledby="hireModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header border-0 pb-0">
+          <h5 class="modal-title fw-bold" id="hireModalLabel">Mulai Proyek Bersama Saya</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="text-muted small">Isi detail kebutuhan proyek Anda, dan saya akan segera menghubungi Anda kembali.</p>
+          <form id="hireForm">
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Nama Lengkap</label>
+              <input type="text" class="form-control" placeholder="Masukkan nama Anda" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Email</label>
+              <input type="email" class="form-control" placeholder="nama@email.com" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Jenis Layanan</label>
+              <select class="form-select">
+                <option>Web Development</option>
+                <option>UI/UX Design</option>
+                <option>App Design</option>
+                <option>Graphic Design</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Detail Pesan</label>
+              <textarea class="form-control" rows="3" placeholder="Ceritakan singkat tentang proyek Anda..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-orange w-100">Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Modal Download CV -->
+  <div class="modal fade" id="cvModal" tabindex="-1" aria-labelledby="cvModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header border-0">
+          <h5 class="modal-title fw-bold" id="cvModalLabel">Curriculum Vitae - Afan Tirta Muttaqin</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center py-4">
+          <div class="info-icon-box mx-auto mb-3" style="width: 64px; height: 64px; font-size: 2rem;">
+            <i class="bi bi-file-earmark-pdf-fill"></i>
+          </div>
+          <h6 class="fw-bold">CV_Afan_Tirta_Muttaqin_WebDeveloper.pdf</h6>
+          <p class="text-muted small mb-4">Ukuran file: 1.4 MB &bull; Diperbarui 2026</p>
+          <div class="d-flex justify-content-center gap-2">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Tutup</button>
+            <a href="img/cv afan.pdf" class="btn btn-orange" download="cv afan.pdf">
+              <i class="bi bi-download me-1"></i> Unduh Sekarang
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Modal Detail Project -->
+  <div class="modal fade" id="projectDetailModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header border-0">
+          <div>
+            <span id="modalProjectCategory" class="project-category d-block">Web Design</span>
+            <h5 id="modalProjectTitle" class="modal-title fw-bold">Judul Project</h5>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img id="modalProjectImg" src="" alt="Preview Project" class="img-fluid rounded mb-3 w-100" style="max-height: 360px; object-fit: cover;">
+          <p id="modalProjectDesc" class="text-muted mb-0"></p>
+        </div>
+        <div class="modal-footer border-0">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Tutup</button>
+          <button type="button" class="btn btn-orange" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#hireModal">
+            Pesan Desain Serupa
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Script Interaktif Filter & Modal -->
+  <script>
+    // Filter Kategori Project
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectItems = document.querySelectorAll('.project-item');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.getAttribute('data-filter');
+        projectItems.forEach(item => {
+          if (filter === 'all' || item.getAttribute('data-category') === filter) {
+            item.style.display = 'block';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Isi Data Dinamis ke Modal Detail Project
+    const projectDetailModal = document.getElementById('projectDetailModal');
+    projectDetailModal.addEventListener('show.bs.modal', event => {
+      const card = event.relatedTarget;
+      document.getElementById('modalProjectTitle').textContent = card.getAttribute('data-title');
+      document.getElementById('modalProjectCategory').textContent = card.getAttribute('data-category');
+      document.getElementById('modalProjectImg').src = card.getAttribute('data-img');
+      document.getElementById('modalProjectDesc').textContent = card.getAttribute('data-desc');
+    });
+
+    // Simulasi Submit Form Hire Me
+    document.getElementById('hireForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Terima kasih! Pesan Anda telah terkirim.');
+      bootstrap.Modal.getInstance(document.getElementById('hireModal')).hide();
+      this.reset();
+    });
+  </script>
+</body>
+</html>
