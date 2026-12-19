@@ -1,0 +1,162 @@
+
+/* ==============================
+   GLOBAL STYLE
+============================== */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ==============================
+   NAVBAR GLASSMORPHISM
+============================== */
+.navbar-glass {
+    background-color: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+/* ==============================
+   LOGO GRADIENT
+============================== */
+.logo-box {
+    width: 38px;
+    height: 38px;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.15rem;
+
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+}
+
+.text-gradient-brand {
+    background: linear-gradient(90deg, #4f46e5, #7c3aed);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ==============================
+   HERO BANNER
+============================== */
+.hero-banner {
+    background: linear-gradient(
+        135deg,
+        #0f172a 0%,
+        #1e1b4b 50%,
+        #4c1d95 100%
+    );
+
+    border-radius: 1.75rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-pattern {
+    background-image: radial-gradient(
+        rgba(255, 255, 255, 0.12) 1px,
+        transparent 1px
+    );
+
+    background-size: 24px 24px;
+    position: absolute;
+    inset: 0;
+    opacity: 0.6;
+}
+
+.text-gradient-hero {
+    background: linear-gradient(90deg, #a5b4fc, #f9a8d4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ==============================
+   PRODUCT CARD
+============================== */
+.product-card {
+    border: 1px solid rgba(226, 232, 240, 0.9);
+    border-radius: 1.5rem;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: #ffffff;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 30px -10px rgba(79, 70, 229, 0.15) !important;
+}
+
+.product-img-wrapper {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background-color: #f1f5f9;
+}
+
+.product-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-img-wrapper img {
+    transform: scale(1.06);
+}
+
+/* ==============================
+   FILTER BUTTON
+============================== */
+.filter-btn.active {
+    background-color: #4f46e5 !important;
+    border-color: #4f46e5 !important;
+    color: #fff !important;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+}
+
+/* ==============================
+   BUY BUTTON
+============================== */
+.btn-buy {
+    background-color: #0f172a;
+    color: #fff;
+    border: none;
+    border-radius: 0.75rem;
+    transition: all 0.2s ease;
+}
+
+.btn-buy:hover {
+    background-color: #4f46e5;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+}
+
+/* ==============================
+   FADE-IN ANIMATION
+============================== */
+.fade-in {
+    animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(14px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
